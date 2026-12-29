@@ -1,0 +1,24 @@
+{
+  "total_rows": 213189,
+  "columns": [
+    "body",
+    "label"
+  ],
+  "missing_text_rows": 620,
+  "missing_label_rows": 772,
+  "invalid_label_rows": 0,
+  "empty_text_rows": 4,
+  "exact_duplicate_rows": 4249,
+  "inconsistent_label_texts": 0,
+  "valid_rows_after_dedup": 208161,
+  "label_distribution": {
+    "0": 108953,
+    "1": 99208
+  },
+  "pattern_stats": {
+    "has_url_token": 0.4576,
+    "has_subject_header": 0.11675,
+    "has_from_header": 0.11555,
+    "has_attachment_hint": 0.024
+  }
+}

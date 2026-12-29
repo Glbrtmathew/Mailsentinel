@@ -1,0 +1,1 @@
+"""MailSentinel core package."""

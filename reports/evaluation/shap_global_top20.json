@@ -1,0 +1,82 @@
+[
+  {
+    "feature": "enron",
+    "mean_abs_shap": 0.40178
+  },
+  {
+    "feature": "wrote",
+    "mean_abs_shap": 0.37474
+  },
+  {
+    "feature": "num_exclamation",
+    "mean_abs_shap": 0.31205
+  },
+  {
+    "feature": "your",
+    "mean_abs_shap": 0.25158
+  },
+  {
+    "feature": "num num",
+    "mean_abs_shap": 0.24649
+  },
+  {
+    "feature": "the",
+    "mean_abs_shap": 0.21044
+  },
+  {
+    "feature": "uppercase_ratio",
+    "mean_abs_shap": 0.18808
+  },
+  {
+    "feature": "max_url_length",
+    "mean_abs_shap": 0.18155
+  },
+  {
+    "feature": "thanks",
+    "mean_abs_shap": 0.17919
+  },
+  {
+    "feature": "max_subdomains",
+    "mean_abs_shap": 0.1726
+  },
+  {
+    "feature": "our",
+    "mean_abs_shap": 0.16018
+  },
+  {
+    "feature": "email",
+    "mean_abs_shap": 0.13045
+  },
+  {
+    "feature": "num",
+    "mean_abs_shap": 0.1231
+  },
+  {
+    "feature": "you",
+    "mean_abs_shap": 0.12267
+  },
+  {
+    "feature": "list",
+    "mean_abs_shap": 0.12104
+  },
+  {
+    "feature": "text_length",
+    "mean_abs_shap": 0.1203
+  },
+  {
+    "feature": "on",
+    "mean_abs_shap": 0.10886
+  },
+  {
+    "feature": "message from",
+    "mean_abs_shap": 0.10608
+  },
+  {
+    "feature": "url",
+    "mean_abs_shap": 0.10167
+  },
+  {
+    "feature": "money",
+    "mean_abs_shap": 0.09933
+  }
+]

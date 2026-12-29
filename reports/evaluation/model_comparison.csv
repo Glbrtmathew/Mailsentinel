@@ -1,0 +1,4 @@
+model_name,model_version,accuracy,precision,recall,f1,roc_auc,pr_auc,latency_ms_per_email,fp,fn
+logreg,1.0.0,0.9791,0.9718,0.9819,0.9768,0.9975,0.9967,0.002,356,226
+xgboost,1.0.0,0.9702,0.9572,0.9772,0.9671,0.996,0.995,0.043,546,285
+bert,1.0.0,0.933,0.9568,0.8906,0.9225,0.9839,0.9817,24.817,18,49

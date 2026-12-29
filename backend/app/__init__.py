@@ -1,0 +1,1 @@
+"""MailSentinel FastAPI application package."""

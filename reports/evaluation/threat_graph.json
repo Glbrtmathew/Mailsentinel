@@ -1,0 +1,1539 @@
+{
+  "nodes": [
+    {
+      "id": "url:http://www.big",
+      "label": "http://www.big",
+      "node_type": "url",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3195",
+      "label": "Email #3195",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3342",
+      "label": "Email #3342",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://www.enhancemefast",
+      "label": "http://www.enhancemefast",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3094",
+      "label": "Email #3094",
+      "node_type": "email",
+      "degree": 3,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://furbelows.net/rr.php",
+      "label": "http://furbelows.net/rr.php",
+      "node_type": "url",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3060",
+      "label": "Email #3060",
+      "node_type": "email",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://lipase.net/rm.php?got",
+      "label": "http://lipase.net/rm.php?got",
+      "node_type": "url",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "sender:jhhva@jxwyvm.com",
+      "label": "jhhva@jxwyvm.com",
+      "node_type": "sender",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3292",
+      "label": "Email #3292",
+      "node_type": "email",
+      "degree": 3,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://netherworld.incbggc.info/oeol",
+      "label": "http://netherworld.incbggc.info/oeol",
+      "node_type": "url",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3302",
+      "label": "Email #3302",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "campaign:2",
+      "label": "Campaign-02",
+      "node_type": "campaign",
+      "degree": 3,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3290",
+      "label": "Email #3290",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3245",
+      "label": "Email #3245",
+      "node_type": "email",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://www.lending-now.com/rl/index",
+      "label": "http://www.lending-now.com/rl/index",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3263",
+      "label": "Email #3263",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3141",
+      "label": "Email #3141",
+      "node_type": "email",
+      "degree": 5,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3329",
+      "label": "Email #3329",
+      "node_type": "email",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://getafundate.com/rr",
+      "label": "http://getafundate.com/rr",
+      "node_type": "url",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://vbfd.is.baewo.com/29",
+      "label": "http://vbfd.is.baewo.com/29",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3090",
+      "label": "Email #3090",
+      "node_type": "email",
+      "degree": 3,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://images.amazon.com/images/p",
+      "label": "http://images.amazon.com/images/p",
+      "node_type": "url",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3225",
+      "label": "Email #3225",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3152",
+      "label": "Email #3152",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3268",
+      "label": "Email #3268",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3143",
+      "label": "Email #3143",
+      "node_type": "email",
+      "degree": 3,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "campaign:4",
+      "label": "Campaign-04",
+      "node_type": "campaign",
+      "degree": 5,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://cornmeal.incbggc.info/oeol",
+      "label": "http://cornmeal.incbggc.info/oeol",
+      "node_type": "url",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3217",
+      "label": "Email #3217",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://www.computron",
+      "label": "http://www.computron",
+      "node_type": "url",
+      "degree": 8,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3262",
+      "label": "Email #3262",
+      "node_type": "email",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://gallanted.com/rm.php?ronn",
+      "label": "http://gallanted.com/rm.php?ronn",
+      "node_type": "url",
+      "degree": 3,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://brookside.incbggc.info/oeol",
+      "label": "http://brookside.incbggc.info/oeol",
+      "node_type": "url",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://ecosystem.incbggc.info/oeol",
+      "label": "http://ecosystem.incbggc.info/oeol",
+      "node_type": "url",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://www.computron-me.com",
+      "label": "http://www.computron-me.com",
+      "node_type": "url",
+      "degree": 8,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3088",
+      "label": "Email #3088",
+      "node_type": "email",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3055",
+      "label": "Email #3055",
+      "node_type": "email",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3165",
+      "label": "Email #3165",
+      "node_type": "email",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3265",
+      "label": "Email #3265",
+      "node_type": "email",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://www.cumherecomic.net",
+      "label": "http://www.cumherecomic.net",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3351",
+      "label": "Email #3351",
+      "node_type": "email",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "campaign:5",
+      "label": "Campaign-05",
+      "node_type": "campaign",
+      "degree": 6,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3267",
+      "label": "Email #3267",
+      "node_type": "email",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3320",
+      "label": "Email #3320",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3229",
+      "label": "Email #3229",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://depletive.com/soft/world",
+      "label": "http://depletive.com/soft/world",
+      "node_type": "url",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3197",
+      "label": "Email #3197",
+      "node_type": "email",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://www.pkjen.com/mcam.html",
+      "label": "http://www.pkjen.com/mcam.html",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3233",
+      "label": "Email #3233",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3214",
+      "label": "Email #3214",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "campaign:3",
+      "label": "Campaign-03",
+      "node_type": "campaign",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3139",
+      "label": "Email #3139",
+      "node_type": "email",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3250",
+      "label": "Email #3250",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "campaign:10",
+      "label": "Campaign-10",
+      "node_type": "campaign",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://www.qrefi.net/book.php",
+      "label": "http://www.qrefi.net/book.php",
+      "node_type": "url",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3205",
+      "label": "Email #3205",
+      "node_type": "email",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://www.jomena.info/find",
+      "label": "http://www.jomena.info/find",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "domain:gallanted.com",
+      "label": "gallanted.com",
+      "node_type": "domain",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://ossifies.com/spur/?aa",
+      "label": "http://ossifies.com/spur/?aa",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://gluiest.biz/et/?1663800",
+      "label": "http://gluiest.biz/et/?1663800",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3299",
+      "label": "Email #3299",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://www.okelwom.biz/do",
+      "label": "http://www.okelwom.biz/do",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "domain:rd.yahoo.com",
+      "label": "rd.yahoo.com",
+      "node_type": "domain",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://www..com",
+      "label": "http://www..com",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://www.meganbang.biz/bld/acc/no",
+      "label": "http://www.meganbang.biz/bld/acc/no",
+      "node_type": "url",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3281",
+      "label": "Email #3281",
+      "node_type": "email",
+      "degree": 3,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3269",
+      "label": "Email #3269",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3211",
+      "label": "Email #3211",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "domain:www.qrefi.net",
+      "label": "www.qrefi.net",
+      "node_type": "domain",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3131",
+      "label": "Email #3131",
+      "node_type": "email",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3347",
+      "label": "Email #3347",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3298",
+      "label": "Email #3298",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://depletive.com/rr.php",
+      "label": "http://depletive.com/rr.php",
+      "node_type": "url",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3287",
+      "label": "Email #3287",
+      "node_type": "email",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://reattain.com/cs/?got",
+      "label": "http://reattain.com/cs/?got",
+      "node_type": "url",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://www.sister",
+      "label": "http://www.sister",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "sender:raymon@hhdx.com",
+      "label": "raymon@hhdx.com",
+      "node_type": "sender",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "domain:hhdx.com",
+      "label": "hhdx.com",
+      "node_type": "domain",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3190",
+      "label": "Email #3190",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "domain:jxwyvm.com",
+      "label": "jxwyvm.com",
+      "node_type": "domain",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://cash-market.info/p",
+      "label": "http://cash-market.info/p",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3167",
+      "label": "Email #3167",
+      "node_type": "email",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "domain:partied.net",
+      "label": "partied.net",
+      "node_type": "domain",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3220",
+      "label": "Email #3220",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://rrc.onetuetion.com/stap.gif",
+      "label": "http://rrc.onetuetion.com/stap.gif",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3339",
+      "label": "Email #3339",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://www.dermaradiant.com",
+      "label": "http://www.dermaradiant.com",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://www.big-money-busniess.com",
+      "label": "http://www.big-money-busniess.com",
+      "node_type": "url",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3182",
+      "label": "Email #3182",
+      "node_type": "email",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3212",
+      "label": "Email #3212",
+      "node_type": "email",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "domain:lipase.net",
+      "label": "lipase.net",
+      "node_type": "domain",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://gwxl.fy.perfectfate.com/roc",
+      "label": "http://gwxl.fy.perfectfate.com/roc",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://www.1",
+      "label": "http://www.1",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://furbelows.net/soft/world",
+      "label": "http://furbelows.net/soft/world",
+      "node_type": "url",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3280",
+      "label": "Email #3280",
+      "node_type": "email",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3343",
+      "label": "Email #3343",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "campaign:8",
+      "label": "Campaign-08",
+      "node_type": "campaign",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3206",
+      "label": "Email #3206",
+      "node_type": "email",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3213",
+      "label": "Email #3213",
+      "node_type": "email",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3157",
+      "label": "Email #3157",
+      "node_type": "email",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "domain:getafundate.com",
+      "label": "getafundate.com",
+      "node_type": "domain",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://braggart.cc.revetments.net/rm",
+      "label": "http://braggart.cc.revetments.net/rm",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3308",
+      "label": "Email #3308",
+      "node_type": "email",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3162",
+      "label": "Email #3162",
+      "node_type": "email",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://www.naturalgolden.com/retract/counterattack",
+      "label": "http://www.naturalgolden.com/retract/counterattack",
+      "node_type": "url",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3173",
+      "label": "Email #3173",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://www.qrefi.net/?id=al",
+      "label": "http://www.qrefi.net/?id=al",
+      "node_type": "url",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3199",
+      "label": "Email #3199",
+      "node_type": "email",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "campaign:7",
+      "label": "Campaign-07",
+      "node_type": "campaign",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://medianly.com/cs/?dcent",
+      "label": "http://medianly.com/cs/?dcent",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "domain:depletive.com",
+      "label": "depletive.com",
+      "node_type": "domain",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3255",
+      "label": "Email #3255",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://getafundate.com/aac/acf.html",
+      "label": "http://getafundate.com/aac/acf.html",
+      "node_type": "url",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3107",
+      "label": "Email #3107",
+      "node_type": "email",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "url:http://dl.gg.passwordtourzone.com/yip",
+      "label": "http://dl.gg.passwordtourzone.com/yip",
+      "node_type": "url",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3096",
+      "label": "Email #3096",
+      "node_type": "email",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3153",
+      "label": "Email #3153",
+      "node_type": "email",
+      "degree": 1,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "email:3316",
+      "label": "Email #3316",
+      "node_type": "email",
+      "degree": 0,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    },
+    {
+      "id": "domain:furbelows.net",
+      "label": "furbelows.net",
+      "node_type": "domain",
+      "degree": 2,
+      "community_id": 0,
+      "degree_centrality": 0.0
+    }
+  ],
+  "edges": [
+    {
+      "source": "url:http://www.big",
+      "target": "email:3060",
+      "relation": "contains_url"
+    },
+    {
+      "source": "email:3094",
+      "target": "url:http://reattain.com/cs/?got",
+      "relation": "contains_url"
+    },
+    {
+      "source": "email:3094",
+      "target": "url:http://lipase.net/rm.php?got",
+      "relation": "contains_url"
+    },
+    {
+      "source": "email:3094",
+      "target": "campaign:4",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "url:http://furbelows.net/rr.php",
+      "target": "email:3088",
+      "relation": "contains_url"
+    },
+    {
+      "source": "url:http://furbelows.net/rr.php",
+      "target": "domain:furbelows.net",
+      "relation": "hosted_on"
+    },
+    {
+      "source": "email:3060",
+      "target": "url:http://www.big-money-busniess.com",
+      "relation": "contains_url"
+    },
+    {
+      "source": "url:http://lipase.net/rm.php?got",
+      "target": "domain:lipase.net",
+      "relation": "hosted_on"
+    },
+    {
+      "source": "sender:jhhva@jxwyvm.com",
+      "target": "email:3157",
+      "relation": "sent_by"
+    },
+    {
+      "source": "sender:jhhva@jxwyvm.com",
+      "target": "domain:jxwyvm.com",
+      "relation": "belongs_to_domain"
+    },
+    {
+      "source": "email:3292",
+      "target": "url:http://www.computron-me.com",
+      "relation": "contains_url"
+    },
+    {
+      "source": "email:3292",
+      "target": "url:http://www.computron",
+      "relation": "contains_url"
+    },
+    {
+      "source": "email:3292",
+      "target": "campaign:3",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "url:http://netherworld.incbggc.info/oeol",
+      "target": "email:3141",
+      "relation": "contains_url"
+    },
+    {
+      "source": "campaign:2",
+      "target": "email:3205",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "campaign:2",
+      "target": "email:3206",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "campaign:2",
+      "target": "email:3245",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "email:3141",
+      "target": "url:http://images.amazon.com/images/p",
+      "relation": "contains_url"
+    },
+    {
+      "source": "email:3141",
+      "target": "url:http://cornmeal.incbggc.info/oeol",
+      "relation": "contains_url"
+    },
+    {
+      "source": "email:3141",
+      "target": "url:http://brookside.incbggc.info/oeol",
+      "relation": "contains_url"
+    },
+    {
+      "source": "email:3141",
+      "target": "url:http://ecosystem.incbggc.info/oeol",
+      "relation": "contains_url"
+    },
+    {
+      "source": "email:3329",
+      "target": "campaign:7",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "url:http://getafundate.com/rr",
+      "target": "email:3096",
+      "relation": "contains_url"
+    },
+    {
+      "source": "url:http://getafundate.com/rr",
+      "target": "domain:getafundate.com",
+      "relation": "hosted_on"
+    },
+    {
+      "source": "email:3090",
+      "target": "url:http://depletive.com/soft/world",
+      "relation": "contains_url"
+    },
+    {
+      "source": "email:3090",
+      "target": "url:http://depletive.com/rr.php",
+      "relation": "contains_url"
+    },
+    {
+      "source": "email:3090",
+      "target": "campaign:4",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "email:3143",
+      "target": "url:http://www.qrefi.net/?id=al",
+      "relation": "contains_url"
+    },
+    {
+      "source": "email:3143",
+      "target": "url:http://www.qrefi.net/book.php",
+      "relation": "contains_url"
+    },
+    {
+      "source": "email:3143",
+      "target": "campaign:5",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "campaign:4",
+      "target": "email:3165",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "campaign:4",
+      "target": "email:3182",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "campaign:4",
+      "target": "email:3199",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "url:http://www.computron",
+      "target": "email:3055",
+      "relation": "contains_url"
+    },
+    {
+      "source": "url:http://www.computron",
+      "target": "email:3139",
+      "relation": "contains_url"
+    },
+    {
+      "source": "url:http://www.computron",
+      "target": "email:3162",
+      "relation": "contains_url"
+    },
+    {
+      "source": "url:http://www.computron",
+      "target": "email:3167",
+      "relation": "contains_url"
+    },
+    {
+      "source": "url:http://www.computron",
+      "target": "email:3212",
+      "relation": "contains_url"
+    },
+    {
+      "source": "url:http://www.computron",
+      "target": "email:3262",
+      "relation": "contains_url"
+    },
+    {
+      "source": "url:http://www.computron",
+      "target": "email:3281",
+      "relation": "contains_url"
+    },
+    {
+      "source": "email:3262",
+      "target": "url:http://www.computron-me.com",
+      "relation": "contains_url"
+    },
+    {
+      "source": "url:http://gallanted.com/rm.php?ronn",
+      "target": "email:3287",
+      "relation": "contains_url"
+    },
+    {
+      "source": "url:http://gallanted.com/rm.php?ronn",
+      "target": "domain:gallanted.com",
+      "relation": "hosted_on"
+    },
+    {
+      "source": "url:http://gallanted.com/rm.php?ronn",
+      "target": "email:3351",
+      "relation": "contains_url"
+    },
+    {
+      "source": "url:http://www.computron-me.com",
+      "target": "email:3055",
+      "relation": "contains_url"
+    },
+    {
+      "source": "url:http://www.computron-me.com",
+      "target": "email:3139",
+      "relation": "contains_url"
+    },
+    {
+      "source": "url:http://www.computron-me.com",
+      "target": "email:3162",
+      "relation": "contains_url"
+    },
+    {
+      "source": "url:http://www.computron-me.com",
+      "target": "email:3167",
+      "relation": "contains_url"
+    },
+    {
+      "source": "url:http://www.computron-me.com",
+      "target": "email:3212",
+      "relation": "contains_url"
+    },
+    {
+      "source": "url:http://www.computron-me.com",
+      "target": "email:3281",
+      "relation": "contains_url"
+    },
+    {
+      "source": "email:3088",
+      "target": "url:http://furbelows.net/soft/world",
+      "relation": "contains_url"
+    },
+    {
+      "source": "email:3265",
+      "target": "campaign:5",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "campaign:5",
+      "target": "email:3153",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "campaign:5",
+      "target": "email:3213",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "campaign:5",
+      "target": "email:3267",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "campaign:5",
+      "target": "email:3308",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "url:http://depletive.com/soft/world",
+      "target": "domain:depletive.com",
+      "relation": "hosted_on"
+    },
+    {
+      "source": "email:3197",
+      "target": "campaign:8",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "campaign:3",
+      "target": "email:3281",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "url:http://www.qrefi.net/book.php",
+      "target": "domain:www.qrefi.net",
+      "relation": "hosted_on"
+    },
+    {
+      "source": "url:http://www.meganbang.biz/bld/acc/no",
+      "target": "email:3107",
+      "relation": "contains_url"
+    },
+    {
+      "source": "domain:www.qrefi.net",
+      "target": "url:http://www.qrefi.net/?id=al",
+      "relation": "hosted_on"
+    },
+    {
+      "source": "email:3131",
+      "target": "sender:raymon@hhdx.com",
+      "relation": "sent_by"
+    },
+    {
+      "source": "email:3131",
+      "target": "domain:hhdx.com",
+      "relation": "from_domain"
+    },
+    {
+      "source": "url:http://depletive.com/rr.php",
+      "target": "domain:depletive.com",
+      "relation": "hosted_on"
+    },
+    {
+      "source": "sender:raymon@hhdx.com",
+      "target": "domain:hhdx.com",
+      "relation": "belongs_to_domain"
+    },
+    {
+      "source": "domain:jxwyvm.com",
+      "target": "email:3157",
+      "relation": "from_domain"
+    },
+    {
+      "source": "url:http://furbelows.net/soft/world",
+      "target": "domain:furbelows.net",
+      "relation": "hosted_on"
+    },
+    {
+      "source": "email:3280",
+      "target": "campaign:7",
+      "relation": "in_campaign"
+    },
+    {
+      "source": "domain:getafundate.com",
+      "target": "url:http://getafundate.com/aac/acf.html",
+      "relation": "hosted_on"
+    },
+    {
+      "source": "url:http://www.naturalgolden.com/retract/counterattack",
+      "target": "email:3107",
+      "relation": "contains_url"
+    },
+    {
+      "source": "url:http://getafundate.com/aac/acf.html",
+      "target": "email:3096",
+      "relation": "contains_url"
+    }
+  ],
+  "analytics": {
+    "num_nodes": 608,
+    "num_edges": 398,
+    "num_components": 243,
+    "largest_component_size": 42,
+    "num_communities": 244,
+    "node_type_counts": {
+      "email": 300,
+      "sender": 5,
+      "domain": 135,
+      "url": 159,
+      "campaign": 9
+    },
+    "top_degree_nodes": [
+      {
+        "node": "url:http://www.computron",
+        "node_type": "url",
+        "label": "http://www.computron",
+        "score": 0.02306,
+        "degree": 14
+      },
+      {
+        "node": "campaign:2",
+        "node_type": "campaign",
+        "label": "Campaign-02",
+        "score": 0.01812,
+        "degree": 11
+      },
+      {
+        "node": "campaign:5",
+        "node_type": "campaign",
+        "label": "Campaign-05",
+        "score": 0.01647,
+        "degree": 10
+      },
+      {
+        "node": "email:3213",
+        "node_type": "email",
+        "label": "Email #3213",
+        "score": 0.01483,
+        "degree": 9
+      },
+      {
+        "node": "url:http://www.computron-me.com",
+        "node_type": "url",
+        "label": "http://www.computron-me.com",
+        "score": 0.01483,
+        "degree": 9
+      },
+      {
+        "node": "campaign:8",
+        "node_type": "campaign",
+        "label": "Campaign-08",
+        "score": 0.01153,
+        "degree": 7
+      },
+      {
+        "node": "campaign:4",
+        "node_type": "campaign",
+        "label": "Campaign-04",
+        "score": 0.00988,
+        "degree": 6
+      },
+      {
+        "node": "email:3141",
+        "node_type": "email",
+        "label": "Email #3141",
+        "score": 0.00824,
+        "degree": 5
+      },
+      {
+        "node": "email:3245",
+        "node_type": "email",
+        "label": "Email #3245",
+        "score": 0.00824,
+        "degree": 5
+      },
+      {
+        "node": "email:3269",
+        "node_type": "email",
+        "label": "Email #3269",
+        "score": 0.00824,
+        "degree": 5
+      },
+      {
+        "node": "campaign:3",
+        "node_type": "campaign",
+        "label": "Campaign-03",
+        "score": 0.00824,
+        "degree": 5
+      },
+      {
+        "node": "campaign:7",
+        "node_type": "campaign",
+        "label": "Campaign-07",
+        "score": 0.00659,
+        "degree": 4
+      },
+      {
+        "node": "email:3090",
+        "node_type": "email",
+        "label": "Email #3090",
+        "score": 0.00494,
+        "degree": 3
+      },
+      {
+        "node": "email:3094",
+        "node_type": "email",
+        "label": "Email #3094",
+        "score": 0.00494,
+        "degree": 3
+      },
+      {
+        "node": "email:3143",
+        "node_type": "email",
+        "label": "Email #3143",
+        "score": 0.00494,
+        "degree": 3
+      }
+    ],
+    "top_betweenness_nodes": [
+      {
+        "node": "campaign:5",
+        "node_type": "campaign",
+        "label": "Campaign-05",
+        "score": 0.00463
+      },
+      {
+        "node": "email:3213",
+        "node_type": "email",
+        "label": "Email #3213",
+        "score": 0.00332
+      },
+      {
+        "node": "campaign:2",
+        "node_type": "campaign",
+        "label": "Campaign-02",
+        "score": 0.00167
+      },
+      {
+        "node": "email:3245",
+        "node_type": "email",
+        "label": "Email #3245",
+        "score": 0.00109
+      },
+      {
+        "node": "email:3308",
+        "node_type": "email",
+        "label": "Email #3308",
+        "score": 0.00096
+      },
+      {
+        "node": "email:3265",
+        "node_type": "email",
+        "label": "Email #3265",
+        "score": 0.00085
+      },
+      {
+        "node": "email:3153",
+        "node_type": "email",
+        "label": "Email #3153",
+        "score": 0.00085
+      },
+      {
+        "node": "email:3143",
+        "node_type": "email",
+        "label": "Email #3143",
+        "score": 0.00082
+      },
+      {
+        "node": "domain:rd.yahoo.com",
+        "node_type": "domain",
+        "label": "rd.yahoo.com",
+        "score": 0.00073
+      },
+      {
+        "node": "url:http://rd.yahoo.com/allegheny/*",
+        "node_type": "url",
+        "label": "http://rd.yahoo.com/allegheny/*",
+        "score": 0.00068
+      },
+      {
+        "node": "campaign:4",
+        "node_type": "campaign",
+        "label": "Campaign-04",
+        "score": 0.00065
+      },
+      {
+        "node": "url:http://compytonia.com/index.php?s",
+        "node_type": "url",
+        "label": "http://compytonia.com/index.php?s",
+        "score": 0.00058
+      },
+      {
+        "node": "url:http://computingland.com/index.php?s",
+        "node_type": "url",
+        "label": "http://computingland.com/index.php?s",
+        "score": 0.00058
+      },
+      {
+        "node": "url:http://www.jhaevb.info",
+        "node_type": "url",
+        "label": "http://www.jhaevb.info",
+        "score": 0.00058
+      },
+      {
+        "node": "email:3199",
+        "node_type": "email",
+        "label": "Email #3199",
+        "score": 0.00053
+      }
+    ]
+  }
+}

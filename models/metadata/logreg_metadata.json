@@ -1,0 +1,33 @@
+{
+  "model_name": "logreg",
+  "model_version": "1.0.0",
+  "trained_at": "2026-12-01T05:40:57.590107+00:00",
+  "params": {
+    "C": 5.0,
+    "penalty": "l2",
+    "class_weight": "balanced"
+  },
+  "metrics": {
+    "accuracy": 0.9791038345540716,
+    "precision": 0.9717773902013636,
+    "recall": 0.9818968279397629,
+    "f1": 0.9768109012670332,
+    "roc_auc": 0.9974545424389966,
+    "pr_auc": 0.9967224589557374,
+    "confusion_matrix": {
+      "tn": 15012,
+      "fp": 356,
+      "fn": 226,
+      "tp": 12258
+    },
+    "false_positive_rate": 0.02316501821967725,
+    "false_negative_rate": 0.018103172060237104,
+    "support_legit": 15368,
+    "support_phishing": 12484,
+    "latency_ms_per_email": 0.0021957999997539446,
+    "f1_ci_95": [
+      0.9748,
+      0.9786
+    ]
+  }
+}

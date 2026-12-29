@@ -1,0 +1,24 @@
+{
+  "phishing_sample_size": 800,
+  "legitimate_sample_size": 400,
+  "phishing_financial_entity_rate": 0.5138,
+  "legitimate_financial_entity_rate": 0.565,
+  "phishing_entity_counts": {
+    "ORG": 1817,
+    "PERSON": 1360,
+    "MONEY": 1347,
+    "DATE": 1040,
+    "BANK_ACCOUNT": 54,
+    "INVOICE_ID": 719,
+    "DUE_DATE": 128
+  },
+  "legitimate_entity_counts": {
+    "ORG": 1410,
+    "PERSON": 1637,
+    "MONEY": 347,
+    "DATE": 1185,
+    "BANK_ACCOUNT": 5,
+    "INVOICE_ID": 465,
+    "DUE_DATE": 79
+  }
+}

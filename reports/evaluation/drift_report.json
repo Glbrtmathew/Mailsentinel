@@ -1,0 +1,65 @@
+[
+  {
+    "feature": "text_length",
+    "psi": 0.0003,
+    "ks_statistic": 0.008,
+    "p_value": 0.102048,
+    "ref_mean": 1840.34,
+    "cur_mean": 1991.363,
+    "status": "stable"
+  },
+  {
+    "feature": "word_count",
+    "psi": 0.0004,
+    "ks_statistic": 0.0069,
+    "p_value": 0.228463,
+    "ref_mean": 273.666,
+    "cur_mean": 303.55,
+    "status": "stable"
+  },
+  {
+    "feature": "num_urls",
+    "psi": 0.0,
+    "ks_statistic": 0.0023,
+    "p_value": 0.999763,
+    "ref_mean": 1.095,
+    "cur_mean": 1.038,
+    "status": "stable"
+  },
+  {
+    "feature": "num_exclamation",
+    "psi": 0.0,
+    "ks_statistic": 0.0013,
+    "p_value": 1.0,
+    "ref_mean": 1.247,
+    "cur_mean": 1.306,
+    "status": "stable"
+  },
+  {
+    "feature": "uppercase_ratio",
+    "psi": 0.0002,
+    "ks_statistic": 0.0051,
+    "p_value": 0.596064,
+    "ref_mean": 0.076,
+    "cur_mean": 0.076,
+    "status": "stable"
+  },
+  {
+    "feature": "digit_ratio",
+    "psi": 0.0004,
+    "ks_statistic": 0.0056,
+    "p_value": 0.45703,
+    "ref_mean": 0.03,
+    "cur_mean": 0.029,
+    "status": "stable"
+  },
+  {
+    "feature": "num_attachments",
+    "psi": 0.0,
+    "ks_statistic": 0.0006,
+    "p_value": 1.0,
+    "ref_mean": 0.104,
+    "cur_mean": 0.105,
+    "status": "stable"
+  }
+]

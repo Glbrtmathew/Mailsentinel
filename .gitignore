@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+*.local
+
+# Jupyter & Experiment Tracking
+.ipynb_checkpoints/
+mlruns/
+catboost_info/
+
+# Datasets & Processed Parquet Files (reproducible from Dataset.csv & notebooks 01-03)
+Dataset.csv
+data/**/*.csv
+data/**/*.parquet
+
+# Trained Model Binaries (reproducible by running notebooks 04-08; keep models/metadata/*.json)
+models/*.joblib
+models/*.pkl
+models/*.bin
+models/*.safetensors
+models/bert*/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

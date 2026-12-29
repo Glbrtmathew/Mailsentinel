@@ -1,0 +1,266 @@
+[
+  {
+    "cluster_id": 0,
+    "campaign_name": "Campaign-01: Replica / Watches / Replica Watches",
+    "cluster_method": "kmeans",
+    "size": 530,
+    "top_terms": [
+      "replica",
+      "watches",
+      "replica watches",
+      "rolex",
+      "replica classics"
+    ],
+    "top_domains": [
+      "fetessteersit.com",
+      "nievetubaelay.com",
+      "navesbaconzek.com",
+      "undeeruncis.com",
+      "asterduskyhah.com"
+    ],
+    "first_seen": "2026-12-01T06:39:57.614533+00:00",
+    "last_seen": "2026-12-01T06:39:57.614533+00:00"
+  },
+  {
+    "cluster_id": 1,
+    "campaign_name": "Campaign-02: Num Num / Num Email / Num Mobile",
+    "cluster_method": "kmeans",
+    "size": 1551,
+    "top_terms": [
+      "num num",
+      "num email",
+      "num mobile",
+      "mobile num",
+      "phone num"
+    ],
+    "top_domains": [
+      "ilook.tw",
+      "www.china-itoy.com",
+      "cafe.daum.net",
+      "www.tex-po.com",
+      "www.tex-win.com"
+    ],
+    "first_seen": "2026-12-01T06:39:57.614533+00:00",
+    "last_seen": "2026-12-01T06:39:57.614533+00:00"
+  },
+  {
+    "cluster_id": 2,
+    "campaign_name": "Campaign-03: Click / Mail / Com",
+    "cluster_method": "kmeans",
+    "size": 1906,
+    "top_terms": [
+      "click",
+      "mail",
+      "com",
+      "receive",
+      "free"
+    ],
+    "top_domains": [
+      "go2.travelocity.com",
+      "www.southwest.com",
+      "continentalairlines.rsc01.net",
+      "insync-online.p04.com",
+      "www.usairways.com"
+    ],
+    "first_seen": "2026-12-01T06:39:57.614533+00:00",
+    "last_seen": "2026-12-01T06:39:57.614533+00:00"
+  },
+  {
+    "cluster_id": 3,
+    "campaign_name": "Campaign-04: Online / Viagra / Health",
+    "cluster_method": "kmeans",
+    "size": 1092,
+    "top_terms": [
+      "online",
+      "viagra",
+      "health",
+      "prices",
+      "save"
+    ],
+    "top_domains": [
+      "www.sierratradingpost.com",
+      "counhowantto.com",
+      "mailman.eppg.com",
+      "www.freshstore",
+      "loanfinanc.com"
+    ],
+    "first_seen": "2026-12-01T06:39:57.614533+00:00",
+    "last_seen": "2026-12-01T06:39:57.614533+00:00"
+  },
+  {
+    "cluster_id": 4,
+    "campaign_name": "Campaign-05: Num Num / Price / Adobe",
+    "cluster_method": "kmeans",
+    "size": 3742,
+    "top_terms": [
+      "num num",
+      "price",
+      "adobe",
+      "price num",
+      "num adobe"
+    ],
+    "top_domains": [
+      "www.tiscali.co.uk",
+      "mailman.eppg.com",
+      "www.protosoft.biz",
+      "www.oem-cds.com",
+      "www.software-disks.com"
+    ],
+    "first_seen": "2026-12-01T06:39:57.614533+00:00",
+    "last_seen": "2026-12-01T06:39:57.614533+00:00"
+  },
+  {
+    "cluster_id": 5,
+    "campaign_name": "Campaign-06: Anatrim / Weight / Product",
+    "cluster_method": "kmeans",
+    "size": 265,
+    "top_terms": [
+      "anatrim",
+      "weight",
+      "product",
+      "appetite",
+      "people"
+    ],
+    "top_domains": [
+      "www.400epillz7k.cn",
+      "www.promfore.com",
+      "051.fruityveggizquick.com",
+      "www.sadjfjshfd.com",
+      "www.pubet.hk"
+    ],
+    "first_seen": "2026-12-01T06:39:57.614533+00:00",
+    "last_seen": "2026-12-01T06:39:57.614533+00:00"
+  },
+  {
+    "cluster_id": 6,
+    "campaign_name": "Campaign-07: Love / Penis / New",
+    "cluster_method": "kmeans",
+    "size": 1291,
+    "top_terms": [
+      "love",
+      "penis",
+      "new",
+      "inches",
+      "life"
+    ],
+    "top_domains": [
+      "www.sierratradingpost.com",
+      "62.193.225.122",
+      "milddear.com",
+      "dearcan.com",
+      "wearplaces.com"
+    ],
+    "first_seen": "2026-12-01T06:39:57.614533+00:00",
+    "last_seen": "2026-12-01T06:39:57.614533+00:00"
+  },
+  {
+    "cluster_id": 7,
+    "campaign_name": "Campaign-08: Said / Man / Like",
+    "cluster_method": "kmeans",
+    "size": 1772,
+    "top_terms": [
+      "said",
+      "man",
+      "like",
+      "good",
+      "know"
+    ],
+    "top_domains": [
+      "quotes.ino.com",
+      "www.ino.com",
+      "news.ino.com",
+      "store.ino.com",
+      "www.globalcharts.com"
+    ],
+    "first_seen": "2026-12-01T06:39:57.614533+00:00",
+    "last_seen": "2026-12-01T06:39:57.614533+00:00"
+  },
+  {
+    "cluster_id": 8,
+    "campaign_name": "Campaign-09: Attach / Attach Url / Url Url",
+    "cluster_method": "kmeans",
+    "size": 878,
+    "top_terms": [
+      "attach",
+      "attach url",
+      "url url",
+      "url sincerely",
+      "need"
+    ],
+    "top_domains": [
+      "kakegawasaki.com",
+      "www.enlargeplus.net",
+      "www.jeweldive.com",
+      "www.opera.com",
+      "www.diaochan.net"
+    ],
+    "first_seen": "2026-12-01T06:39:57.614533+00:00",
+    "last_seen": "2026-12-01T06:39:57.614533+00:00"
+  },
+  {
+    "cluster_id": 9,
+    "campaign_name": "Campaign-10: Statements / Company / Securities",
+    "cluster_method": "kmeans",
+    "size": 452,
+    "top_terms": [
+      "statements",
+      "company",
+      "securities",
+      "stock",
+      "report"
+    ],
+    "top_domains": [
+      "finance.yahoo.com",
+      "www.sec.gov",
+      "www.nasd.com.readers",
+      "mailman.eppg.com",
+      "www.ipcaller.com"
+    ],
+    "first_seen": "2026-12-01T06:39:57.614533+00:00",
+    "last_seen": "2026-12-01T06:39:57.614533+00:00"
+  },
+  {
+    "cluster_id": 10,
+    "campaign_name": "Campaign-11: Bank / Money / Account",
+    "cluster_method": "kmeans",
+    "size": 918,
+    "top_terms": [
+      "bank",
+      "money",
+      "account",
+      "transaction",
+      "fund"
+    ],
+    "top_domains": [
+      "news.bbc.co.uk",
+      "www.cnn.com",
+      "www.tiscali.co.uk",
+      "yoursite.com",
+      "www.msn.fr"
+    ],
+    "first_seen": "2026-12-01T06:39:57.614533+00:00",
+    "last_seen": "2026-12-01T06:39:57.614533+00:00"
+  },
+  {
+    "cluster_id": 11,
+    "campaign_name": "Campaign-12: Canadianpharmacy / Drugs / Quality",
+    "cluster_method": "kmeans",
+    "size": 603,
+    "top_terms": [
+      "canadianpharmacy",
+      "drugs",
+      "quality",
+      "medications",
+      "generic"
+    ],
+    "top_domains": [
+      "mineintuition.com",
+      "deartry.hk",
+      "virtualjok.com",
+      "plainrest.hk",
+      "spreadreciprocity.com"
+    ],
+    "first_seen": "2026-12-01T06:39:57.614533+00:00",
+    "last_seen": "2026-12-01T06:39:57.614533+00:00"
+  }
+]
